@@ -1,5 +1,7 @@
 # Local import and validation
 
+This document records the original transfer snapshot. The [December 1 Drive refresh](drive-import-2026-12-01.md) supersedes its partial seed-training status and notebook/figure inventory; historical findings below are retained.
+
 Imported `~/Downloads/marine_debris_transfer.zip` without overwriting existing files. The archive has 70 payload files plus `transfer_manifest.json` (71 entries; 5,601,794 uncompressed bytes). Archive SHA-256:
 
 `4660db5ab27b2fdcca711b95f0bd6a86bfd7466e4ae7ce99c11349066f46027c`

@@ -1,0 +1,13 @@
+Dataset,Image ID,Model,Annotations,Predictions,Confidence threshold
+J-Litter,925,Original,1,1,0.05
+J-Litter,925,Multi-domain,1,1,0.05
+J-Litter,2183,Original,1,1,0.05
+J-Litter,2183,Multi-domain,1,3,0.05
+Lokrum,3049,Original,3,0,0.05
+Lokrum,3049,Multi-domain,3,3,0.05
+Lokrum,3502,Original,1,0,0.05
+Lokrum,3502,Multi-domain,1,5,0.05
+Marseille,8279,Original,1,1,0.05
+Marseille,8279,Multi-domain,1,5,0.05
+Marseille,8114,Original,1,0,0.05
+Marseille,8114,Multi-domain,1,5,0.05

@@ -1,0 +1,5 @@
+Outcome,Dataset,Image ID,F1 change
+Both succeed,J-Litter,925,0.0
+Multi-domain improves,Lokrum,3046,0.5
+Multi-domain worsens,Lokrum,4660,-0.8333333333333334
+Both miss all objects,Lokrum,3049,0.0

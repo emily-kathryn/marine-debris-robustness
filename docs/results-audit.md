@@ -1,5 +1,7 @@
 # Results audit
 
+This document records the original transfer snapshot. The [December 1 Drive refresh](drive-import-2026-12-01.md) supersedes its partial seed-training status and notebook/figure inventory; historical findings below are retained.
+
 Historical `results/`, the J-Litter split and `transfer_manifest.json` were retained without rewriting. The archive contains 70 payload files and one manifest; the manifest lists all 70 and reports stripped notebook outputs.
 
 Checks against saved artifacts:

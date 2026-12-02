@@ -1,0 +1,350 @@
+{
+  "import_date": "2026-12-01",
+  "account": "development Google account verified in Chrome",
+  "drive_read_only": true,
+  "source_folders": {
+    "project": "https://drive.google.com/drive/folders/1RFcKvZyx2GA1FXfbPlbJ5fvgV5Xk-3Ur",
+    "multidomain": "https://drive.google.com/drive/folders/1czJmLMFkkxKDlkDsdPuJevajIJMZqOo_",
+    "final_analysis": "https://drive.google.com/drive/folders/1K7hwGoGMLFGg3bEFWalg_Xa4TV2t-33y"
+  },
+  "archives": [
+    {
+      "name": "drive-download-20261202T015459Z-1-001.zip",
+      "sha256": "e1a0368d6bcded00e8c1f2c3ce692eed6fc41a79f0448ba3a35aa42d98e0ca8a"
+    },
+    {
+      "name": "drive-download-20261202T015512Z-1-001.zip",
+      "sha256": "bb13518a2a17b1f295c6c4d08f56793a92b54928198347c46499cdbd9fd10f8c"
+    },
+    {
+      "name": "drive-download-20261202T015535Z-1-001.zip",
+      "sha256": "f52ddc5932175fcd1142f35da5557f3e1a7a464438a5a35e61fa1592748ae332"
+    },
+    {
+      "name": "drive-download-20261202T015552Z-1-001.zip",
+      "sha256": "9125a90844e9bffffb228d4c59379b6a6e54deffce2d7dd1ead456b5f9096110"
+    },
+    {
+      "name": "drive-download-20261202T015605Z-1-001.zip",
+      "sha256": "e2ee16bdef2bb8f39e12be352c1618b48b84e65f871b3b072358d3e446db88bd"
+    },
+    {
+      "name": "final_analysis-20261202T015445Z-1-001.zip",
+      "sha256": "013df76b9504ff5639bd4adf4a096d420adbef937a7fbe596a12c3e2116ab7b7"
+    }
+  ],
+  "files": [
+    {
+      "source": "notebooks/06_multidomain_training.ipynb",
+      "destination": "outputs/drive-import-2026-12-01/original-notebooks/06_multidomain_training.ipynb",
+      "source_sha256": "9df26b224efda005ca496ae1dcd3a67728101de4d016905aa15131f122c1ad30",
+      "sha256": "9df26b224efda005ca496ae1dcd3a67728101de4d016905aa15131f122c1ad30",
+      "preserved_previous": null,
+      "transformation": null
+    },
+    {
+      "source": "notebooks/06_multidomain_training.ipynb",
+      "destination": "notebooks/06_multidomain_training.ipynb",
+      "source_sha256": "9df26b224efda005ca496ae1dcd3a67728101de4d016905aa15131f122c1ad30",
+      "sha256": "9d9dbb73be4639c9653b8290a3fbc6d31534af86e995cafb30b2d12f16028c4e",
+      "preserved_previous": "docs/history/2026-12-01-before-drive/notebooks/06_multidomain_training.ipynb",
+      "transformation": "cleared outputs, execution counts, runtime metadata and widget state; source unchanged"
+    },
+    {
+      "source": "notebooks/07_final_analysis.ipynb",
+      "destination": "outputs/drive-import-2026-12-01/original-notebooks/07_final_analysis.ipynb",
+      "source_sha256": "8d7d1db8a1891680832faf01bd973c60e06741625903a8070ddf6551714755ab",
+      "sha256": "8d7d1db8a1891680832faf01bd973c60e06741625903a8070ddf6551714755ab",
+      "preserved_previous": null,
+      "transformation": null
+    },
+    {
+      "source": "notebooks/07_final_analysis.ipynb",
+      "destination": "notebooks/07_final_analysis.ipynb",
+      "source_sha256": "8d7d1db8a1891680832faf01bd973c60e06741625903a8070ddf6551714755ab",
+      "sha256": "d11d1c0676cb6e7206ae4b16bac0ea1e37d0deb738d6ef7391fd6cf549ec8e63",
+      "preserved_previous": null,
+      "transformation": "cleared outputs, execution counts, runtime metadata and widget state; source unchanged"
+    },
+    {
+      "source": "notebooks/08_visual_demo.ipynb",
+      "destination": "outputs/drive-import-2026-12-01/original-notebooks/08_visual_demo.ipynb",
+      "source_sha256": "65c361a45a30a2413298c69e7e228f15885f8ae3edcf299b8fb957060860dc06",
+      "sha256": "65c361a45a30a2413298c69e7e228f15885f8ae3edcf299b8fb957060860dc06",
+      "preserved_previous": null,
+      "transformation": null
+    },
+    {
+      "source": "notebooks/08_visual_demo.ipynb",
+      "destination": "notebooks/08_visual_demo.ipynb",
+      "source_sha256": "65c361a45a30a2413298c69e7e228f15885f8ae3edcf299b8fb957060860dc06",
+      "sha256": "25941877b1ebd520a4dd901a095a02abcdae125ea8f127effdcacaae86477f74",
+      "preserved_previous": null,
+      "transformation": "cleared outputs, execution counts, runtime metadata and widget state; source unchanged"
+    },
+    {
+      "source": "seed42/args.yaml",
+      "destination": "results/yolo_detection/multidomain/multidomain_2000_seed42/args.yaml",
+      "source_sha256": "535eb9f482492dbc2560b7a5f56ccb67d8bf130e1861561c9b43688a01943d47",
+      "sha256": "535eb9f482492dbc2560b7a5f56ccb67d8bf130e1861561c9b43688a01943d47",
+      "preserved_previous": null,
+      "transformation": null
+    },
+    {
+      "source": "seed42/results.csv",
+      "destination": "results/yolo_detection/multidomain/multidomain_2000_seed42/results.csv",
+      "source_sha256": "dc4efd02786b975ab12ee9c2d5012560e04bc43f2b4e1c6f442c43cc482daf27",
+      "sha256": "dc4efd02786b975ab12ee9c2d5012560e04bc43f2b4e1c6f442c43cc482daf27",
+      "preserved_previous": null,
+      "transformation": null
+    },
+    {
+      "source": "seed123/args.yaml",
+      "destination": "results/yolo_detection/multidomain/multidomain_2000_seed123/args.yaml",
+      "source_sha256": "fc312ef143e987f34b765ab8a00f7e9029e033b389f6887b251a0742d1bf1ff5",
+      "sha256": "fc312ef143e987f34b765ab8a00f7e9029e033b389f6887b251a0742d1bf1ff5",
+      "preserved_previous": null,
+      "transformation": null
+    },
+    {
+      "source": "seed123/results.csv",
+      "destination": "results/yolo_detection/multidomain/multidomain_2000_seed123/results.csv",
+      "source_sha256": "c4487914d226ec456d8b4cf11d73d93558ef72a85c2a0ab51ea41db5be01c007",
+      "sha256": "c4487914d226ec456d8b4cf11d73d93558ef72a85c2a0ab51ea41db5be01c007",
+      "preserved_previous": "docs/history/2026-12-01-before-drive/results/yolo_detection/multidomain/multidomain_2000_seed123/results.csv",
+      "transformation": null
+    },
+    {
+      "source": "seed456/args.yaml",
+      "destination": "results/yolo_detection/multidomain/multidomain_2000_seed456/args.yaml",
+      "source_sha256": "15c4de247f0e46b89c18cbabcc31816ebe5c5fa4439f7a723e836adb3200190e",
+      "sha256": "15c4de247f0e46b89c18cbabcc31816ebe5c5fa4439f7a723e836adb3200190e",
+      "preserved_previous": null,
+      "transformation": null
+    },
+    {
+      "source": "seed456/results.csv",
+      "destination": "results/yolo_detection/multidomain/multidomain_2000_seed456/results.csv",
+      "source_sha256": "879dc45d629b8d965585cb96587519398e240e0bc9115565a9fb917429976718",
+      "sha256": "879dc45d629b8d965585cb96587519398e240e0bc9115565a9fb917429976718",
+      "preserved_previous": null,
+      "transformation": null
+    },
+    {
+      "source": "multidomain/marseille_baseline_verification.csv",
+      "destination": "results/yolo_detection/multidomain/marseille_baseline_verification.csv",
+      "source_sha256": "a365d0e71c2adb32606134499c20813432c75e3ee72c363759f42b99eddc70a0",
+      "sha256": "a365d0e71c2adb32606134499c20813432c75e3ee72c363759f42b99eddc70a0",
+      "preserved_previous": null,
+      "transformation": null
+    },
+    {
+      "source": "multidomain/multidomain_repeated_results.csv",
+      "destination": "results/yolo_detection/multidomain/multidomain_repeated_results.csv",
+      "source_sha256": "614210afaedbba3b891336063793e58b6a483c76c0b536970a13c09b2edd17ce",
+      "sha256": "614210afaedbba3b891336063793e58b6a483c76c0b536970a13c09b2edd17ce",
+      "preserved_previous": null,
+      "transformation": null
+    },
+    {
+      "source": "multidomain/multidomain_seed_summary.csv",
+      "destination": "results/yolo_detection/multidomain/multidomain_seed_summary.csv",
+      "source_sha256": "2c875fd6b15edfe5d469463e518c43ac32c8ba56e0477b4d886e58b710bbd3b8",
+      "sha256": "2c875fd6b15edfe5d469463e518c43ac32c8ba56e0477b4d886e58b710bbd3b8",
+      "preserved_previous": null,
+      "transformation": null
+    },
+    {
+      "source": "final_analysis/adaptation_comparison_percent.csv",
+      "destination": "results/yolo_detection/final_analysis/adaptation_comparison_percent.csv",
+      "source_sha256": "fe64b9aa3a28982db642b4b4609907593f7dc5ecc032476151aedec2322b36c0",
+      "sha256": "fe64b9aa3a28982db642b4b4609907593f7dc5ecc032476151aedec2322b36c0",
+      "preserved_previous": null,
+      "transformation": null
+    },
+    {
+      "source": "final_analysis/dataset_figure_samples.csv",
+      "destination": "results/yolo_detection/final_analysis/dataset_figure_samples.csv",
+      "source_sha256": "b071c56689666673fd4ce6c53a07bb2c3115537b6ee10894f469b05a58ce1314",
+      "sha256": "b071c56689666673fd4ce6c53a07bb2c3115537b6ee10894f469b05a58ce1314",
+      "preserved_previous": null,
+      "transformation": null
+    },
+    {
+      "source": "final_analysis/figures/figure_01_dataset_examples.pdf",
+      "destination": "outputs/research-figures/final_analysis/figures/figure_01_dataset_examples.pdf",
+      "source_sha256": "ff7baaad4435d4c8ccf4413e9f5e5c91210b4372f7cbd362c3de40b77845ea0b",
+      "sha256": "ff7baaad4435d4c8ccf4413e9f5e5c91210b4372f7cbd362c3de40b77845ea0b",
+      "preserved_previous": null,
+      "transformation": null
+    },
+    {
+      "source": "final_analysis/figures/figure_01_dataset_examples.png",
+      "destination": "outputs/research-figures/final_analysis/figures/figure_01_dataset_examples.png",
+      "source_sha256": "70c4711c52d306911c0f71a5679f5165d8c30dc1f8d382f49183e37b8b66baf9",
+      "sha256": "70c4711c52d306911c0f71a5679f5165d8c30dc1f8d382f49183e37b8b66baf9",
+      "preserved_previous": null,
+      "transformation": null
+    },
+    {
+      "source": "final_analysis/figures/figure_02_augmentation_examples.pdf",
+      "destination": "outputs/research-figures/final_analysis/figures/figure_02_augmentation_examples.pdf",
+      "source_sha256": "81e495dd10315c44e3afaca057f45ca7054756977abf59510505e497fdf303b4",
+      "sha256": "81e495dd10315c44e3afaca057f45ca7054756977abf59510505e497fdf303b4",
+      "preserved_previous": null,
+      "transformation": null
+    },
+    {
+      "source": "final_analysis/figures/figure_02_augmentation_examples.png",
+      "destination": "outputs/research-figures/final_analysis/figures/figure_02_augmentation_examples.png",
+      "source_sha256": "4ed14bab850b120b4d24fedaaca5913b20b963f2e4fbd703f095edfbcba64e1f",
+      "sha256": "4ed14bab850b120b4d24fedaaca5913b20b963f2e4fbd703f095edfbcba64e1f",
+      "preserved_previous": null,
+      "transformation": null
+    },
+    {
+      "source": "final_analysis/figures/figure_03_generalization_gap.pdf",
+      "destination": "results/yolo_detection/final_analysis/figures/figure_03_generalization_gap.pdf",
+      "source_sha256": "7698c4b5e7ccd02a15ca6198d25629376fcc357976e52a9b7c782d73e95263de",
+      "sha256": "7698c4b5e7ccd02a15ca6198d25629376fcc357976e52a9b7c782d73e95263de",
+      "preserved_previous": null,
+      "transformation": null
+    },
+    {
+      "source": "final_analysis/figures/figure_03_generalization_gap.png",
+      "destination": "results/yolo_detection/final_analysis/figures/figure_03_generalization_gap.png",
+      "source_sha256": "c688c15463b3a138b51b9537e823a18ff7d451715f7a30a29aec340ed0ebd735",
+      "sha256": "c688c15463b3a138b51b9537e823a18ff7d451715f7a30a29aec340ed0ebd735",
+      "preserved_previous": null,
+      "transformation": null
+    },
+    {
+      "source": "final_analysis/figures/figure_04_overfitting_forgetting.pdf",
+      "destination": "results/yolo_detection/final_analysis/figures/figure_04_overfitting_forgetting.pdf",
+      "source_sha256": "8a7cfbea2b8d5d7909b16130eac357e8851cbe387534610e78bba67ce0383aa7",
+      "sha256": "8a7cfbea2b8d5d7909b16130eac357e8851cbe387534610e78bba67ce0383aa7",
+      "preserved_previous": null,
+      "transformation": null
+    },
+    {
+      "source": "final_analysis/figures/figure_04_overfitting_forgetting.png",
+      "destination": "results/yolo_detection/final_analysis/figures/figure_04_overfitting_forgetting.png",
+      "source_sha256": "56aa38f3c18b3f4d4b65dcf1feb25054dfa39561c7e5baa891ec8f9ff343a4a3",
+      "sha256": "56aa38f3c18b3f4d4b65dcf1feb25054dfa39561c7e5baa891ec8f9ff343a4a3",
+      "preserved_previous": null,
+      "transformation": null
+    },
+    {
+      "source": "final_analysis/figures/figure_05_external_comparison.pdf",
+      "destination": "results/yolo_detection/final_analysis/figures/figure_05_external_comparison.pdf",
+      "source_sha256": "d5e77df382e7509fa41dd096fe71190666177eccbb7a20020fd432fd9b5b51e2",
+      "sha256": "d5e77df382e7509fa41dd096fe71190666177eccbb7a20020fd432fd9b5b51e2",
+      "preserved_previous": null,
+      "transformation": null
+    },
+    {
+      "source": "final_analysis/figures/figure_05_external_comparison.png",
+      "destination": "results/yolo_detection/final_analysis/figures/figure_05_external_comparison.png",
+      "source_sha256": "39567272c1cdfaa4c1c706dfd1559a92e188cc5cda5000306c7aa3e51c119386",
+      "sha256": "39567272c1cdfaa4c1c706dfd1559a92e188cc5cda5000306c7aa3e51c119386",
+      "preserved_previous": null,
+      "transformation": null
+    },
+    {
+      "source": "final_analysis/figures/figure_06_qualitative_comparison.pdf",
+      "destination": "outputs/research-figures/final_analysis/figures/figure_06_qualitative_comparison.pdf",
+      "source_sha256": "561cec3a1009e902f523874ca103ccd48295ca20b63a6cfadca08fe0359d0abf",
+      "sha256": "561cec3a1009e902f523874ca103ccd48295ca20b63a6cfadca08fe0359d0abf",
+      "preserved_previous": null,
+      "transformation": null
+    },
+    {
+      "source": "final_analysis/figures/figure_06_qualitative_comparison.png",
+      "destination": "outputs/research-figures/final_analysis/figures/figure_06_qualitative_comparison.png",
+      "source_sha256": "c8e48a8b2a7ac679dfd503a9388a3d76031241ef35632cbc2b846ecee6a86a15",
+      "sha256": "c8e48a8b2a7ac679dfd503a9388a3d76031241ef35632cbc2b846ecee6a86a15",
+      "preserved_previous": null,
+      "transformation": null
+    },
+    {
+      "source": "final_analysis/figures/figure_06_selected_detection_cases.pdf",
+      "destination": "outputs/research-figures/final_analysis/figures/figure_06_selected_detection_cases.pdf",
+      "source_sha256": "02d01bb9b395edee3b24a23968bbfd35daf8b41b40a9317d8d158280262e02be",
+      "sha256": "02d01bb9b395edee3b24a23968bbfd35daf8b41b40a9317d8d158280262e02be",
+      "preserved_previous": null,
+      "transformation": null
+    },
+    {
+      "source": "final_analysis/figures/figure_06_selected_detection_cases.png",
+      "destination": "outputs/research-figures/final_analysis/figures/figure_06_selected_detection_cases.png",
+      "source_sha256": "c0219bcfe46eace23b07ff85404fafa625c0b32592570a38ed06f7fb1b4990ce",
+      "sha256": "c0219bcfe46eace23b07ff85404fafa625c0b32592570a38ed06f7fb1b4990ce",
+      "preserved_previous": null,
+      "transformation": null
+    },
+    {
+      "source": "final_analysis/figures/supplementary_01_object_size_analysis.pdf",
+      "destination": "results/yolo_detection/final_analysis/figures/supplementary_01_object_size_analysis.pdf",
+      "source_sha256": "8ff1015207c3d3a18f8e675cf77a9519f6f11c2aa1c809ffdf7db5c2ca2f4f83",
+      "sha256": "8ff1015207c3d3a18f8e675cf77a9519f6f11c2aa1c809ffdf7db5c2ca2f4f83",
+      "preserved_previous": null,
+      "transformation": null
+    },
+    {
+      "source": "final_analysis/figures/supplementary_01_object_size_analysis.png",
+      "destination": "results/yolo_detection/final_analysis/figures/supplementary_01_object_size_analysis.png",
+      "source_sha256": "e607ea7fd2605adeb5c88b644e8b7324903bd6a38374cdaa7c09abb4290c181a",
+      "sha256": "e607ea7fd2605adeb5c88b644e8b7324903bd6a38374cdaa7c09abb4290c181a",
+      "preserved_previous": null,
+      "transformation": null
+    },
+    {
+      "source": "final_analysis/multidomain_summary_percent.csv",
+      "destination": "results/yolo_detection/final_analysis/multidomain_summary_percent.csv",
+      "source_sha256": "982a2f493a17bb52365662c2998de6a4e918c43ddebd2206f2a8c7120d00b3ec",
+      "sha256": "982a2f493a17bb52365662c2998de6a4e918c43ddebd2206f2a8c7120d00b3ec",
+      "preserved_previous": null,
+      "transformation": null
+    },
+    {
+      "source": "final_analysis/overall_model_comparison_percent.csv",
+      "destination": "results/yolo_detection/final_analysis/overall_model_comparison_percent.csv",
+      "source_sha256": "ff70f7400d3d30e71b27cad84e59a3005a1280041ace70297e1e7cdabc09ec13",
+      "sha256": "ff70f7400d3d30e71b27cad84e59a3005a1280041ace70297e1e7cdabc09ec13",
+      "preserved_previous": null,
+      "transformation": null
+    },
+    {
+      "source": "final_analysis/qualitative_comparison.csv",
+      "destination": "results/yolo_detection/final_analysis/qualitative_comparison.csv",
+      "source_sha256": "c64fae47786a49d3aae0febaf54a98ee1b675ac28c043d06ceef26e3805b2653",
+      "sha256": "c64fae47786a49d3aae0febaf54a98ee1b675ac28c043d06ceef26e3805b2653",
+      "preserved_previous": null,
+      "transformation": null
+    },
+    {
+      "source": "final_analysis/qualitative_sample_results.csv",
+      "destination": "results/yolo_detection/final_analysis/qualitative_sample_results.csv",
+      "source_sha256": "6547541d01ac50a83928cd83e83a5a01b59c43bb7e1b523fc87e87b110200d90",
+      "sha256": "6547541d01ac50a83928cd83e83a5a01b59c43bb7e1b523fc87e87b110200d90",
+      "preserved_previous": null,
+      "transformation": null
+    },
+    {
+      "source": "final_analysis/sampled_recall_by_size.csv",
+      "destination": "results/yolo_detection/final_analysis/sampled_recall_by_size.csv",
+      "source_sha256": "37d5ebe6632f10f9b0fdc36b74f1d12e9061711c87058c038568a08c05352ceb",
+      "sha256": "37d5ebe6632f10f9b0fdc36b74f1d12e9061711c87058c038568a08c05352ceb",
+      "preserved_previous": null,
+      "transformation": null
+    },
+    {
+      "source": "final_analysis/selected_detection_cases.csv",
+      "destination": "results/yolo_detection/final_analysis/selected_detection_cases.csv",
+      "source_sha256": "741cb15e4a0e8b8cacc25636f9b4b1a24192694c92cde8a74a3d487f3871301c",
+      "sha256": "741cb15e4a0e8b8cacc25636f9b4b1a24192694c92cde8a74a3d487f3871301c",
+      "preserved_previous": null,
+      "transformation": null
+    }
+  ]
+}

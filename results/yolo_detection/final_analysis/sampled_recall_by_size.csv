@@ -1,0 +1,5 @@
+dataset,size,Objects,Recall
+J-Litter test,Larger (≥1%),90,66.66666666666666
+J-Litter test,Small (<1%),123,63.41463414634146
+SeaClear Lokrum,Larger (≥1%),82,17.073170731707318
+SeaClear Lokrum,Small (<1%),322,4.3478260869565215

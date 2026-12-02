@@ -1,6 +1,6 @@
 # Notebook and source guide
 
-The eight imported notebooks remain byte-for-byte unchanged from the transfer. They are research session records, not a linear pipeline to run unattended. Colab mount, download, package-install and Git push cells are historical operations: review cells individually before running. No Drive access is needed to inspect the repository's saved results.
+Notebooks 00–05 (including both 04 versions) remain byte-for-byte unchanged from the original transfer. Notebooks 06–08 were refreshed from development Drive on December 1, 2026; their code/markdown sources are unchanged, with outputs and runtime metadata removed for repository distribution. The prior 06 is preserved in `docs/history/2026-12-01-before-drive/notebooks/`. They are research session records, not a linear pipeline to run unattended. Colab mount, download, package-install and Git push cells are historical operations: review cells individually before running. No Drive access is needed to inspect the repository's saved results.
 
 | Notebook | Role |
 | --- | --- |
@@ -11,9 +11,11 @@ The eight imported notebooks remain byte-for-byte unchanged from the transfer. T
 | 04 original | Full detection data conversion, baseline training, full-split evaluation and error analyses |
 | 04 clean | Saved-result review plus optional object-summary and sampled-recall regeneration |
 | 05 | Label/split audits, 25/100-image adaptation, interpolation, source retention, mixed-source and augmentation experiments |
-| 06 | 1,000 + 1,000 image multi-domain preparation, training, evaluation and repeated-seed training |
+| 06 | 1,000 + 1,000 image multi-domain preparation, training, evaluation and completed repeated-seed training |
+| 07 | Final model comparison, three-seed mAP50–95 summaries, dataset/augmentation examples, sampled size recall and qualitative cases |
+| 08 | Gradio research demo, threshold exploration and optional unfamiliar-image/YOLO-World experiments |
 
-07 and 08 are not implemented. Repeated-seed training is still running; the archive is a partial snapshot.
+All three seed logs now contain 15/15 epochs; the repeated evaluation table contains 12 seed/split rows. Open [demo instructions](demo.md) before using 08: it installs packages, mounts Drive and launches a shared Gradio endpoint; optional YOLO-World cells can acquire additional weights. These actions were not run during import.
 
 ## Notebook 04 comparison
 
