@@ -1,0 +1,4 @@
+train: /content/drive/MyDrive/MarineDebrisProject/results/yolo_detection/generalization_experiments/mixed_source_200_yolo/train.txt
+val: /content/drive/MyDrive/MarineDebrisProject/results/yolo_detection/generalization_experiments/pilot_25_yolo/images/val
+nc: 1
+names: ['debris']

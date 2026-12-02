@@ -1,0 +1,28 @@
+{
+  "source_notebook": "04_yolo_detection.ipynb",
+  "jl_categories_mapped_to_debris": 5,
+  "sc_categories_mapped_to_debris": 29,
+  "sc_excluded_categories": [
+    "animal_etc",
+    "animal_fish",
+    "animal_shells",
+    "animal_sponge",
+    "animal_starfish",
+    "animal_urchin",
+    "plant",
+    "rov_bluerov",
+    "rov_cable",
+    "rov_tortuga",
+    "rov_vehicle_leg"
+  ],
+  "sc_split_by_site": {
+    "Bistrina": "train",
+    "Jakljan": "train",
+    "Slano": "train",
+    "Lokrum": "val",
+    "Marseille": "test"
+  },
+  "sc_invalid_boxes_after_clipping_by_site": {},
+  "split_coverage_and_group_checks": "passed",
+  "notes": "Category equivalence and frame-level grouping require manual review."
+}

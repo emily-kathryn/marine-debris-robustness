@@ -1,0 +1,6 @@
+path: /content/drive/MyDrive/MarineDebrisProject/results/yolo_detection/generalization_experiments/jlitter_test_yolo
+train: images/test
+val: images/test
+test: images/test
+nc: 1
+names: ['debris']

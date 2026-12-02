@@ -1,0 +1,26 @@
+image_id,file_name,site,camera,split,has_litter,original_category_ids
+3435,410.jpg,Bistrina,Bluerobotics HD,train,True,[14]
+4369,758.jpg,Bistrina,Bluerobotics HD,train,True,[14]
+119,1105.jpg,Bistrina,Bluerobotics HD,train,True,[16]
+505,1453.jpg,Bistrina,Bluerobotics HD,train,True,"[16, 10]"
+984,1885.jpg,Bistrina,Paralenz Vaquita Gen 2,train,True,"[12, 12, 12, 11, 11, 34]"
+1556,2402.jpg,Bistrina,Paralenz Vaquita Gen 2,train,True,"[14, 23]"
+2124,2920.jpg,Bistrina,Paralenz Vaquita Gen 2,train,True,"[10, 1, 10, 14]"
+2698,3437.jpg,Bistrina,Paralenz Vaquita Gen 2,train,True,"[1, 16]"
+5008,2021_09_16_16_15_03_Front_07-33-25.jpg,Bistrina,SIP-E323CV,train,True,[16]
+5072,2021_09_16_17_00_17_Front_fixed_twice_01-12-10.jpg,Bistrina,SIP-E323CV,train,False,[]
+5136,2021_09_17_11_24_42_Front_10-03-20.jpg,Bistrina,SIP-E323CV,train,False,[]
+3660,4302.jpg,Jakljan,Bluerobotics HD,train,True,"[10, 10, 19, 10, 19, 19, 12, 19, 10]"
+3726,4362.jpg,Jakljan,Bluerobotics HD,train,True,[10]
+3793,4422.jpg,Jakljan,Bluerobotics HD,train,True,[4]
+3859,4482.jpg,Jakljan,Bluerobotics HD,train,True,[12]
+3983,4594.jpg,Jakljan,Paralenz Vaquita,train,True,[10]
+4008,4616.jpg,Jakljan,Paralenz Vaquita,train,False,[]
+4032,4638.jpg,Jakljan,Paralenz Vaquita,train,False,[]
+4482,86.jpg,Slano,Bluerobotics HD,train,True,"[11, 13, 1, 19, 16]"
+312,128.jpg,Slano,Bluerobotics HD,train,True,"[4, 5, 10, 10, 22, 19, 12, 12, 12, 1, 12]"
+779,170.jpg,Slano,Bluerobotics HD,train,True,"[12, 7, 26, 4, 10]"
+1243,212.jpg,Slano,Bluerobotics HD,train,True,"[12, 21]"
+3906,4524.jpg,Slano,Paralenz Vaquita,train,True,"[10, 10, 26]"
+3932,4548.jpg,Slano,Paralenz Vaquita,train,True,[10]
+3959,4572.jpg,Slano,Paralenz Vaquita,train,True,"[4, 26, 22]"

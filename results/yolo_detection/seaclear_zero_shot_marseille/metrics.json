@@ -1,0 +1,13 @@
+{
+  "experiment": "J-Litter to SeaClear zero-shot",
+  "model": "YOLO11n",
+  "training_dataset": "J-Litter",
+  "evaluation_dataset": "SeaClear",
+  "evaluation_site": "Marseille",
+  "test_images": 3441,
+  "fine_tuning": false,
+  "precision": 0.10344180812154179,
+  "recall": 0.5631861118202706,
+  "map50": 0.14507275968461025,
+  "map50_95": 0.07097516149506519
+}

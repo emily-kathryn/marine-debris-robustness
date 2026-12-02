@@ -1,0 +1,5 @@
+site,confidence_threshold,ground_truth,predictions,true_positives,false_positives,false_negatives,max_confidence
+Lokrum,0.05,3,0,0,0,3,
+Lokrum,0.25,3,0,0,0,3,
+Marseille,0.05,1,1,0,1,1,0.367
+Marseille,0.25,1,1,0,1,1,0.367

@@ -1,0 +1,5 @@
+site,type,image,labeled_objects,predicted_objects,max_confidence
+Lokrum,Debris,4008.jpg,3,0,
+Lokrum,Background,246.jpg,0,0,
+Marseille,Debris,Cam1_16_23_22_10_11_2020.mp4_00602.jpg,1,1,0.367
+Marseille,Background,Cam1_16_24_32_10_11_2020.mp4_00827.jpg,0,0,

@@ -1,0 +1,31 @@
+# Python and local environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+.DS_Store
+# Local credentials
+.env
+.env.*
+!.env.example
+.aws/
+credentials*.json
+service-account*.json
+# Large data / models; keep the transferred split manifest
+/data/*
+!/data/jlitter/
+/data/jlitter/*
+!/data/jlitter/splits/
+/data/jlitter/splits/*
+!/data/jlitter/splits/jlitter_grouped_split.json
+/models/*
+*.pt
+*.pth
+*.onnx
+*.zip
+*.tar
+*.tar.gz
+# New generated runs; historical results/ stays visible
+/runs/
+/outputs/

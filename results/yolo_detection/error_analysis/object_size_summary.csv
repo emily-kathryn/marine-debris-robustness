@@ -1,0 +1,9 @@
+group,objects,median_area,percent_below_1pct
+J-Litter test,514,0.006,58.171
+J-Litter train,3887,0.007,56.213
+J-Litter val,483,0.005,62.526
+SeaClear Bistrina,8708,0.026,26.677
+SeaClear Jakljan,670,0.007,63.433
+SeaClear Lokrum,2507,0.003,78.979
+SeaClear Marseille,3923,0.048,26.281
+SeaClear Slano,994,0.017,29.074

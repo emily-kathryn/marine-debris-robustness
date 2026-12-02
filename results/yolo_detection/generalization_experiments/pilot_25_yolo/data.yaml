@@ -1,0 +1,5 @@
+path: /content/drive/MyDrive/MarineDebrisProject/results/yolo_detection/generalization_experiments/pilot_25_yolo
+train: images/train
+val: images/val
+nc: 1
+names: ['debris']
